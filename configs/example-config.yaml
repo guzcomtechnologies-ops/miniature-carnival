@@ -1,0 +1,11 @@
+# Example Configuration YAML for Guzcomtechnologies
+service:
+  name: miniature-carnival
+  environment: production
+log_level: info
+databases:
+  primary:
+    host: localhost
+    user: admin
+    password: secret
+    port: 5432
